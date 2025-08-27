@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gomitas de Cushuro</title>
+
+  <!-- Fuente cursiva elegante -->
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&display=swap" rel="stylesheet">
+
+  <!-- Enlace al archivo CSS externo -->
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+  <header>
+    <h1>Gomitas de Osito con Cushuro</h1>
+    <p>¡Nutrición ancestral en cada mordida!</p>
+  </header>
+
+  <section>
+    <h2>¿Qué es el cushuro?</h2>
+    <p>El cushuro, también conocido como murmunta, llullucha o llayta, es una cianobacteria andina que crece en lagunas de alta montaña, por encima de los 3,000 metros sobre el nivel del mar. Tiene forma esférica y gelatinosa, parecida a una uva, y es considerada un superalimento peruano por su impresionante valor nutricional. ¡Perfecta para una vida saludable!</p>
+  </section>
+  <section>
+    <h2>¿Quiénes somos?</h2>
+    <p>Somos pequeños emprendedores jóvenes que buscan crear un producto que ayude a contrarrestar a la anemia y otras enfermedades similares</p>
+  </section>
+  <section>
+    <h2>Nuestro producto</h2>
+    <div class="producto">
+      <div class="card">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3f/Gummy_bears.jpg/320px-Gummy_bears.jpg" alt="Gomitas de fresa">
+        <h3>Fresa Andina</h3>
+        <p>Con cushuro y sabor natural de fresa.</p>
+      </div>
+      <div class="card">
+        <img src="https://via.placeholder.com/250x150?text=Gomitas+de+Maracuya" alt="Gomitas de maracuyá">
+        <h3>Maracuyá Vital</h3>
+        <p>Explosión cítrica con cushuro energizante.</p>
+      </div>
+    </div>
+    <br>
+      <div class="boton-con-osito">
+        <img src="imagenes/ositodegoma.png" alt="Osito de goma" class="osito">
+        <button id="boton-comprar">Comprar ahora</button>
+     </div>
+  </section>
+
+  <!-- Modal -->
+  <div id="miModal" class="modal">
+    <div class="modal-content">
+      <span class="close" onclick="document.getElementById('miModal').style.display='none'">&times;</span>
+      <div class="modal-img">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3f/Gummy_bears.jpg/320px-Gummy_bears.jpg" alt="Imagen de gomitas">
+      </div>
+      <div class="modal-info">
+        <h3>Contáctanos</h3>
+        <p>¡Síguenos y haz tu pedido por cualquiera de nuestras redes!</p>
+        <div class="redes">
+          <a href="https://www.instagram.com/tugomitas" target="_blank">📸 Instagram</a>
+          <a href="https://www.facebook.com/tugomitas" target="_blank">📘 Facebook</a>
+          <a href="https://wa.me/51999999999" target="_blank">📱 WhatsApp</a>
+          <a href="mailto:ventas@gomitascushuro.com">📧 Correo electrónico</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <footer>
+    <p>© 2025  Nutri-Gomis. Todos los derechos reservados.</p>
+  </footer>
+  <script>
+  document.addEventListener('keydown', function(event) {
+    if (event.key === 'Escape') {
+      document.getElementById('miModal').style.display = 'none';
+    }
+  });
+  </script>
+  <script>
+  // Mostrar el modal al hacer clic en el botón
+  document.getElementById('boton-comprar').addEventListener('click', function() {
+    document.getElementById('miModal').style.display = 'block';
+  });
+
+  // Cerrar el modal con Escape (ya lo tienes)
+  document.addEventListener('keydown', function(event) {
+    if (event.key === 'Escape') {
+      document.getElementById('miModal').style.display = 'none';
+    }
+  });
+  window.addEventListener('click', function(event) {
+    const modal = document.getElementById('miModal');
+    if (event.target === modal) {
+      modal.style.display = 'none';
+    }
+  });
+</script>
+</body>
+</html>
